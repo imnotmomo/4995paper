@@ -1,0 +1,28 @@
+# venv
+.venv/
+venv/
+
+# secrets
+.env
+.env.*
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# data + ckpts (large; live on HuggingFace or local disk)
+data/
+ckpt/
+logs/
+reports/
+*.bin
+*.pt
+*.safetensors
+
+# editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
